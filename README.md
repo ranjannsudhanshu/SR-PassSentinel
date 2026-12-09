@@ -1,3 +1,5 @@
+[![CI](https://github.com/ranjannsudhanshu/SR-PassSentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/ranjannsudhanshu/SR-PassSentinel/actions/workflows/ci.yml)
+
 # 🔐 SR PassSentinel
 
 **Password Risk Analyzer | SR CyberLabs**
