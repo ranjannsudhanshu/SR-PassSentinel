@@ -1,70 +1,97 @@
-
 # 🔐 SR PassSentinel
 
-### Password Risk Analyzer | SR CyberLabs
+**Password Risk Analyzer | SR CyberLabs**
 
-SR PassSentinel is an educational cybersecurity project built with Python and Streamlit to help users understand password strength, generate secure passwords, and check known password breach exposure.
+SR PassSentinel is an educational Python and Streamlit application that helps users understand password strength, generate passwords, and check known breach exposure through a partial SHA-1 hash-prefix lookup.
 
-## ✨ Features
+## Preview
 
-- 🛡️ **Password Strength Checker** — Analyzes password strength and provides improvement suggestions.
-- 🔑 **Password Generator** — Generates random passwords with configurable lengths.
-- 🔎 **Breach Awareness** — Checks whether a password appears in a known breach dataset using a partial SHA-1 hash-prefix lookup.
-- 🎨 **Cybersecurity Dashboard** — Black background with neon-inspired styling.
-- 🔒 **Privacy Awareness** — Passwords are not intentionally stored in a database by the application.
+![SR PassSentinel dashboard](./Screenshot%202026-10-24%20012546.png)
 
-## 🧰 Tech Stack
+## Features
+
+- **Password strength analysis** — evaluates password characteristics and provides improvement guidance.
+- **Password generator** — generates random passwords with a configurable length.
+- **Breach awareness** — uses a partial SHA-1 hash-prefix lookup with an external breach-check service.
+- **Security dashboard** — Streamlit interface with a dark cybersecurity theme.
+- **Privacy-conscious design** — the application is not intended to store submitted passwords in a password database.
+
+## Technology stack
 
 - Python
 - Streamlit
 - SHA-1 hash-prefix lookup
 - Custom CSS
 
-## 🚀 Installation
+## Project structure
 
-1. Clone this repository:
+```text
+SR-PassSentinel/
+├── app.py
+├── password_checker.py
+├── password_generator.py
+├── breach_checker.py
+├── requirements.txt
+├── SECURITY.md
+└── README.md
+```
 
-   ```bash
-   git clone https://github.com/ranjannsudhanshu/SR-PassSentinel.git
-   ```
+## Installation
 
-2. Open the project folder:
+### 1. Clone the repository
 
-   ```bash
-   cd SR-PassSentinel
-   ```
+```bash
+git clone https://github.com/ranjannsudhanshu/SR-PassSentinel.git
+cd SR-PassSentinel
+```
 
-3. Create a virtual environment:
+### 2. Create and activate a virtual environment
 
-   ```bash
-   python -m venv .venv
-   ```
+**Windows Command Prompt:**
 
-4. Activate it on Windows:
+```cmd
+python -m venv .venv
+.venv\Scripts\activate
+```
 
-   ```bash
-   .venv\Scripts\activate
-   ```
+**macOS / Linux:**
 
-5. Install dependencies:
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+### 3. Install and run
 
-6. Run the application:
+```bash
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+```
 
-   ```bash
-   python -m streamlit run app.py
-   ```
+## Important security notes
 
-## ⚠️ Disclaimer
+- This is an educational tool; strength estimates are heuristic and do not guarantee password security.
+- A negative breach lookup does not prove that a password has never been exposed.
+- The optional breach check sends only a partial SHA-1 hash prefix to the external service; review that service's privacy documentation.
+- Do not reuse an important personal password for testing.
+- Never commit passwords, API keys, or user data.
 
-This project is intended for educational purposes. Password strength estimates are heuristic and do not guarantee security. A negative breach lookup does not prove that a password has never been exposed. The optional breach check contacts an external service and sends a partial SHA-1 hash prefix.
+## Quality checks
 
-## 👨‍💻 Author
+GitHub Actions runs a Python syntax check on pushes and pull requests. Dependabot is configured to check Python dependencies weekly.
 
-**Sudhanshu Ranjan**  
-SR CyberLabs
+## Roadmap
 
-Educational Cybersecurity Project.
+- Add automated tests for strength scoring and password generation.
+- Document generator options and password policy assumptions.
+- Add more detailed accessibility and usability guidance.
+
+## Author
+
+**Sudhanshu Ranjan** · **SR CyberLabs**
+
+- GitHub: [@ranjannsudhanshu](https://github.com/ranjannsudhanshu)
+- Repository: [SR-PassSentinel](https://github.com/ranjannsudhanshu/SR-PassSentinel)
+
+---
+*Built for password-security learning and awareness.*
