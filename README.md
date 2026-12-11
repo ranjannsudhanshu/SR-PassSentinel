@@ -1,8 +1,3 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/SR%20CYBERLABS-PASSWORD%20SECURITY-0f172a?style=for-the-badge&logo=shield&logoColor=22d3ee" alt="SR CyberLabs — Password Security" />
-</p>
-<p align="center"><strong>Password Risk Analysis · Secure Generation · Breach Awareness</strong></p>
-
 [![CI](https://github.com/ranjannsudhanshu/SR-PassSentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/ranjannsudhanshu/SR-PassSentinel/actions/workflows/ci.yml)
 
 # 🔐 SR PassSentinel
@@ -43,7 +38,7 @@ SR-PassSentinel/
 └── README.md
 ```
 
-## Local Application URL\n\nAfter starting Streamlit with the command below, open **http://localhost:8501** in your browser. This address is available only on the computer running the app.\n\n## Installation
+## Installation
 
 ### 1. Clone the repository
 
